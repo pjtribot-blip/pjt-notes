@@ -1,9 +1,10 @@
 # Notes — index
 
-82 notes · Pierre-Jean Tribot · CC BY 4.0
+83 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 83 | Vociférer et signer | 26 novembre 2026 | [fr](fr/vociferer-signer.md) | [en](en/vociferer-signer.md) |
 | 82 | La charge et le gisement | 26 novembre 2026 | [fr](fr/charge-gisement.md) | [en](en/charge-gisement.md) |
 | 81 | Visible partout, résolvable nulle part | 20 novembre 2026 | [fr](fr/visible-resolvable.md) | [en](en/visible-resolvable.md) |
 | 80 | La vigie et le chèque | 18 novembre 2026 | [fr](fr/vigie-cheque.md) | [en](en/vigie-cheque.md) |
