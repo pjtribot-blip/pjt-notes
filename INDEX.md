@@ -1,9 +1,10 @@
 # Notes — index
 
-81 notes · Pierre-Jean Tribot · CC BY 4.0
+82 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 82 | La charge et le gisement | 26 novembre 2026 | [fr](fr/charge-gisement.md) | [en](en/charge-gisement.md) |
 | 81 | Visible partout, résolvable nulle part | 20 novembre 2026 | [fr](fr/visible-resolvable.md) | [en](en/visible-resolvable.md) |
 | 80 | La vigie et le chèque | 18 novembre 2026 | [fr](fr/vigie-cheque.md) | [en](en/vigie-cheque.md) |
 | 79 | Le référendum qui n'a pas eu lieu | 18 novembre 2026 | [fr](fr/referendum-absent.md) | [en](en/referendum-absent.md) |
