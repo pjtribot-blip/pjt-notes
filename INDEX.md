@@ -1,9 +1,10 @@
 # Notes — index
 
-83 notes · Pierre-Jean Tribot · CC BY 4.0
+84 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 84 | De l'institution visible à l'institution transparente | 28 novembre 2026 | [fr](fr/institution-transparente.md) | [en](en/institution-transparente.md) |
 | 83 | Vociférer et signer | 26 novembre 2026 | [fr](fr/vociferer-signer.md) | [en](en/vociferer-signer.md) |
 | 82 | La charge et le gisement | 26 novembre 2026 | [fr](fr/charge-gisement.md) | [en](en/charge-gisement.md) |
 | 81 | Visible partout, résolvable nulle part | 20 novembre 2026 | [fr](fr/visible-resolvable.md) | [en](en/visible-resolvable.md) |
