@@ -1,0 +1,37 @@
+{
+  "upload_type": "publication",
+  "publication_type": "other",
+  "title": "Notes — Pierre-Jean Tribot : corpus des notes éditoriales sur l'intelligence artificielle, la culture, l'édition et l'éducation (FR / EN)",
+  "description": "<p>Corpus complet des notes éditoriales de Pierre-Jean Tribot sur l'intelligence artificielle, la culture, l'édition et l'éducation, en Markdown, bilingue (français et anglais). Chaque note porte un en-tête YAML : titre, sous-titre, date de publication, numéro, langue, auteur, source, licence.</p><p>Le dépôt comprend un index chronologique (<code>INDEX.md</code>) et une frise des concepts (<code>CONCEPTS.md</code>, <code>concepts.json</code>) qui donne, pour chaque notion, la première note où le terme est attesté.</p><p>Chaque version déposée sur Zenodo est un état daté du corpus. Les notes sont publiées sur https://pierrejeantribot.com/notes/ ; en cas de divergence, le site fait foi.</p><p><em>Complete corpus of Pierre-Jean Tribot's editorial notes on artificial intelligence, culture, publishing and education, in Markdown, bilingual (French and English), with a chronological index and a timeline of concepts giving the first note in which each term is attested. Each Zenodo version is a dated snapshot.</em></p>",
+  "creators": [
+    {
+      "name": "Tribot, Pierre-Jean",
+      "orcid": "0009-0002-0112-4155"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "fra",
+  "keywords": [
+    "intelligence artificielle",
+    "artificial intelligence",
+    "souveraineté cognitive",
+    "cognitive sovereignty",
+    "résolvabilité",
+    "resolvability",
+    "culture",
+    "édition",
+    "éducation",
+    "politiques culturelles"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://pierrejeantribot.com/notes/",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/pjtribot-blip/pjt-notes",
+      "relation": "isSupplementTo"
+    }
+  ]
+}

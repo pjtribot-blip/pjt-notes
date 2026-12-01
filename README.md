@@ -19,6 +19,7 @@ The complete corpus of my editorial notes on artificial intelligence, culture, p
 - `fr/<slug>.md` — la note en français / the note in French
 - `en/<slug>.md` — the same note in English
 - `INDEX.md` — la liste complète, du plus récent au plus ancien / the full list, newest first
+- `CONCEPTS.md` — la frise des concepts : première note où chaque notion est attestée / timeline of concepts: the first note in which each term is attested
 
 Chaque fichier porte un *frontmatter* YAML : `title, subtitle, slug, date, number, lang, author, source, license`. / Each file carries a YAML frontmatter.
 
