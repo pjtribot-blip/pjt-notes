@@ -3,6 +3,7 @@
   "licence": "CC BY 4.0",
   "source": "https://github.com/pjtribot-blip/pjt-notes",
   "methode": "Première note du corpus, dans l’ordre de publication, où le terme est attesté. La date est celle de publication portée par la note.",
+  "doi": "10.5281/zenodo.24722947",
   "notes_lues": 84,
   "concepts": [
     {
@@ -53,7 +54,8 @@
         }
       ],
       "notes": 5,
-      "occurrences": 10
+      "occurrences": 10,
+      "papiers": []
     },
     {
       "id": "lisibilite",
@@ -122,7 +124,14 @@
         }
       ],
       "notes": 8,
-      "occurrences": 19
+      "occurrences": 19,
+      "papiers": [
+        {
+          "doi": "10.5281/zenodo.24708582",
+          "date": "2026-11-20",
+          "titre": "Visible Everywhere, Resolvable Nowhere: The Legibility of the Premium Catalog in the Age of Agents"
+        }
+      ]
     },
     {
       "id": "operateur-augmente",
@@ -178,7 +187,8 @@
         }
       ],
       "notes": 6,
-      "occurrences": 15
+      "occurrences": 15,
+      "papiers": []
     },
     {
       "id": "entreprise-liquide",
@@ -216,7 +226,8 @@
         }
       ],
       "notes": 3,
-      "occurrences": 10
+      "occurrences": 10,
+      "papiers": []
     },
     {
       "id": "gouvernement-augmente",
@@ -241,7 +252,8 @@
       },
       "reprises": [],
       "notes": 1,
-      "occurrences": 3
+      "occurrences": 3,
+      "papiers": []
     },
     {
       "id": "souverainete-cognitive",
@@ -351,7 +363,34 @@
         }
       ],
       "notes": 15,
-      "occurrences": 38
+      "occurrences": 38,
+      "papiers": [
+        {
+          "doi": "10.5281/zenodo.24709482",
+          "date": "2026-07-18",
+          "titre": "Cognitive Sovereignty: Defining a Notion, Dating Its Conditions of Urgency"
+        },
+        {
+          "doi": "10.5281/zenodo.24709480",
+          "date": "2026-07-18",
+          "titre": "What Catalogs Do That Models Cannot: Selection, Classification and Mediation as a Stratum of Cognitive Sovereignty"
+        },
+        {
+          "doi": "10.5281/zenodo.24709478",
+          "date": "2026-08-19",
+          "titre": "Five Stages of the Public Discourse on Artificial Intelligence: An Analytical Grid for 2026"
+        },
+        {
+          "doi": "10.5281/zenodo.24709484",
+          "date": "2026-08-30",
+          "titre": "Why Classical Fiscal Instruments Fail Against AI: Impossibility of Taxation, Failure of Pragmatic Paths, and the Return of Extraterritorial Corporate Entities"
+        },
+        {
+          "doi": "10.5281/zenodo.24708582",
+          "date": "2026-11-20",
+          "titre": "Visible Everywhere, Resolvable Nowhere: The Legibility of the Premium Catalog in the Age of Agents"
+        }
+      ]
     },
     {
       "id": "sanctuaire",
@@ -395,7 +434,8 @@
         }
       ],
       "notes": 4,
-      "occurrences": 10
+      "occurrences": 10,
+      "papiers": []
     },
     {
       "id": "commun-numerique",
@@ -427,7 +467,8 @@
         }
       ],
       "notes": 2,
-      "occurrences": 7
+      "occurrences": 7,
+      "papiers": []
     },
     {
       "id": "corpus-qui-repond",
@@ -466,7 +507,8 @@
         }
       ],
       "notes": 3,
-      "occurrences": 4
+      "occurrences": 4,
+      "papiers": []
     },
     {
       "id": "estancieros",
@@ -498,7 +540,8 @@
         }
       ],
       "notes": 2,
-      "occurrences": 7
+      "occurrences": 7,
+      "papiers": []
     },
     {
       "id": "peage",
@@ -560,7 +603,8 @@
         }
       ],
       "notes": 7,
-      "occurrences": 18
+      "occurrences": 18,
+      "papiers": []
     },
     {
       "id": "mort-metadonnee",
@@ -585,7 +629,8 @@
       },
       "reprises": [],
       "notes": 1,
-      "occurrences": 1
+      "occurrences": 1,
+      "papiers": []
     },
     {
       "id": "artiste-lisible",
@@ -617,7 +662,8 @@
         }
       ],
       "notes": 2,
-      "occurrences": 3
+      "occurrences": 3,
+      "papiers": []
     },
     {
       "id": "recoupable",
@@ -645,7 +691,8 @@
         }
       ],
       "notes": 2,
-      "occurrences": 2
+      "occurrences": 2,
+      "papiers": []
     },
     {
       "id": "couche-oubliee",
@@ -670,7 +717,8 @@
       },
       "reprises": [],
       "notes": 1,
-      "occurrences": 1
+      "occurrences": 1,
+      "papiers": []
     },
     {
       "id": "resolvabilite",
@@ -714,7 +762,14 @@
         }
       ],
       "notes": 4,
-      "occurrences": 9
+      "occurrences": 9,
+      "papiers": [
+        {
+          "doi": "10.5281/zenodo.24708582",
+          "date": "2026-11-20",
+          "titre": "Visible Everywhere, Resolvable Nowhere: The Legibility of the Premium Catalog in the Age of Agents"
+        }
+      ]
     },
     {
       "id": "resolvable",
@@ -759,7 +814,14 @@
         }
       ],
       "notes": 4,
-      "occurrences": 9
+      "occurrences": 9,
+      "papiers": [
+        {
+          "doi": "10.5281/zenodo.24708582",
+          "date": "2026-11-20",
+          "titre": "Visible Everywhere, Resolvable Nowhere: The Legibility of the Premium Catalog in the Age of Agents"
+        }
+      ]
     },
     {
       "id": "enqueteur",
@@ -784,7 +846,8 @@
       },
       "reprises": [],
       "notes": 1,
-      "occurrences": 9
+      "occurrences": 9,
+      "papiers": []
     },
     {
       "id": "capital-inscription",
@@ -809,7 +872,8 @@
       },
       "reprises": [],
       "notes": 1,
-      "occurrences": 2
+      "occurrences": 2,
+      "papiers": []
     },
     {
       "id": "fort-alamo",
@@ -834,7 +898,8 @@
       },
       "reprises": [],
       "notes": 1,
-      "occurrences": 3
+      "occurrences": 3,
+      "papiers": []
     },
     {
       "id": "charge-gisement",
@@ -864,7 +929,8 @@
         }
       ],
       "notes": 2,
-      "occurrences": 3
+      "occurrences": 3,
+      "papiers": []
     },
     {
       "id": "institution-transparente",
@@ -889,7 +955,59 @@
       },
       "reprises": [],
       "notes": 1,
-      "occurrences": 2
+      "occurrences": 2,
+      "papiers": []
+    }
+  ],
+  "papiers": [
+    {
+      "doi": "10.5281/zenodo.24709482",
+      "date": "2026-07-18",
+      "titre": "Cognitive Sovereignty: Defining a Notion, Dating Its Conditions of Urgency",
+      "notions": [
+        "souverainete-cognitive"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24709480",
+      "date": "2026-07-18",
+      "titre": "What Catalogs Do That Models Cannot: Selection, Classification and Mediation as a Stratum of Cognitive Sovereignty",
+      "notions": [
+        "souverainete-cognitive"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24709478",
+      "date": "2026-08-19",
+      "titre": "Five Stages of the Public Discourse on Artificial Intelligence: An Analytical Grid for 2026",
+      "notions": [
+        "souverainete-cognitive"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24709484",
+      "date": "2026-08-30",
+      "titre": "Why Classical Fiscal Instruments Fail Against AI: Impossibility of Taxation, Failure of Pragmatic Paths, and the Return of Extraterritorial Corporate Entities",
+      "notions": [
+        "souverainete-cognitive"
+      ]
+    },
+    {
+      "doi": "10.5281/zenodo.24709476",
+      "date": "2026-10-03",
+      "titre": "Measuring AI Deployment: A Proposal for Four Vectors",
+      "notions": []
+    },
+    {
+      "doi": "10.5281/zenodo.24708582",
+      "date": "2026-11-20",
+      "titre": "Visible Everywhere, Resolvable Nowhere: The Legibility of the Premium Catalog in the Age of Agents",
+      "notions": [
+        "resolvabilite",
+        "resolvable",
+        "lisibilite",
+        "souverainete-cognitive"
+      ]
     }
   ]
 }
