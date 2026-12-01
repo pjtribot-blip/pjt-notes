@@ -1,0 +1,895 @@
+{
+  "auteur": "Pierre-Jean Tribot",
+  "licence": "CC BY 4.0",
+  "source": "https://github.com/pjtribot-blip/pjt-notes",
+  "methode": "Première note du corpus, dans l’ordre de publication, où le terme est attesté. La date est celle de publication portée par la note.",
+  "notes_lues": 84,
+  "concepts": [
+    {
+      "id": "decouvrabilite",
+      "concept": "Découvrabilité",
+      "formes_cherchees": [
+        "découvrabilité"
+      ],
+      "premiere_attestation": {
+        "numero": 1,
+        "titre": "L'IA et la prescription culturelle",
+        "date": "mai 2026",
+        "slug": "prescription-culturelle",
+        "forme": "découvrabilité",
+        "extrait": "Il s'agit de comprendre que la découvrabilité — c'est le mot qu'utilisent désormais les institutions culturelles pour parler de ce sujet — n'est pas une question technique secondaire.",
+        "source": "https://pierrejeantribot.com/notes/#prescription-culturelle",
+        "fichier": "fr/prescription-culturelle.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 1,
+        "forme": "discoverability",
+        "fichier": "en/prescription-culturelle.md"
+      },
+      "reprises": [
+        {
+          "numero": 3,
+          "titre": "La programmation et la donnée",
+          "date": "mai 2026",
+          "slug": "programmation-donnee"
+        },
+        {
+          "numero": 7,
+          "titre": "L'institution et la voix",
+          "date": "mai 2026",
+          "slug": "institution-voix"
+        },
+        {
+          "numero": 67,
+          "titre": "L’ère de l’artiste lisible",
+          "date": "7 octobre 2026",
+          "slug": "artiste-lisible"
+        },
+        {
+          "numero": 72,
+          "titre": "Laurent Alexandre et Olivier Babeau, un duo de nostalgiques face à la présidentielle",
+          "date": "21 octobre 2026",
+          "slug": "nostalgiques-presidentielle"
+        }
+      ],
+      "notes": 5,
+      "occurrences": 10
+    },
+    {
+      "id": "lisibilite",
+      "concept": "Lisibilité (par les machines)",
+      "formes_cherchees": [
+        "lisibilité",
+        "lisibles? par (?:les|des|la|une) (?:machines?|agents?|IA)"
+      ],
+      "premiere_attestation": {
+        "numero": 3,
+        "titre": "La programmation et la donnée",
+        "date": "mai 2026",
+        "slug": "programmation-donnee",
+        "forme": "lisible par une machine",
+        "extrait": "Il y a une question que les institutions culturelles ne se posent presque jamais, et qui décide pourtant d'une part croissante de leur visibilité : leur programmation est-elle lisible par une machine ?",
+        "source": "https://pierrejeantribot.com/notes/#programmation-donnee",
+        "fichier": "fr/programmation-donnee.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 3,
+        "forme": "legibility",
+        "fichier": "en/programmation-donnee.md"
+      },
+      "reprises": [
+        {
+          "numero": 7,
+          "titre": "L'institution et la voix",
+          "date": "mai 2026",
+          "slug": "institution-voix"
+        },
+        {
+          "numero": 8,
+          "titre": "La collection et son catalogue",
+          "date": "mai 2026",
+          "slug": "collection-catalogue"
+        },
+        {
+          "numero": 41,
+          "titre": "La SACEM de l’IA est une fausse bonne idée",
+          "date": "7 août 2026",
+          "slug": "sacem-ia"
+        },
+        {
+          "numero": 66,
+          "titre": "Le péage et la source",
+          "date": "7 octobre 2026",
+          "slug": "peage-source"
+        },
+        {
+          "numero": 67,
+          "titre": "L’ère de l’artiste lisible",
+          "date": "7 octobre 2026",
+          "slug": "artiste-lisible"
+        },
+        {
+          "numero": 69,
+          "titre": "Se rendre recoupable",
+          "date": "13 octobre 2026",
+          "slug": "se-rendre-recoupable"
+        },
+        {
+          "numero": 81,
+          "titre": "Visible partout, résolvable nulle part",
+          "date": "20 novembre 2026",
+          "slug": "visible-resolvable"
+        }
+      ],
+      "notes": 8,
+      "occurrences": 19
+    },
+    {
+      "id": "operateur-augmente",
+      "concept": "Opérateur augmenté",
+      "formes_cherchees": [
+        "opérateurs? augmentés?"
+      ],
+      "premiere_attestation": {
+        "numero": 23,
+        "titre": "Le temps de l'entreprise liquide",
+        "date": "17 juin 2026",
+        "slug": "entreprise-liquide",
+        "forme": "opérateur augmenté",
+        "extrait": "Sur deux figures qu'il faut distinguer — l'opérateur augmenté et l'entreprise liquide — et sur ce que leur combinaison change pour les États classiques.",
+        "source": "https://pierrejeantribot.com/notes/#entreprise-liquide",
+        "fichier": "fr/entreprise-liquide.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 23,
+        "forme": "augmented operator",
+        "fichier": "en/entreprise-liquide.md"
+      },
+      "reprises": [
+        {
+          "numero": 24,
+          "titre": "Le retour des cultivés",
+          "date": "17 juin 2026",
+          "slug": "retour-des-cultives"
+        },
+        {
+          "numero": 28,
+          "titre": "Le temps du gouvernement augmenté",
+          "date": "24 juin 2026",
+          "slug": "gouvernement-augmente"
+        },
+        {
+          "numero": 34,
+          "titre": "La souveraineté cognitive passe aussi par les catalogues",
+          "date": "18 juillet 2026",
+          "slug": "souverainete-catalogues"
+        },
+        {
+          "numero": 43,
+          "titre": "Taxer l'IA : une question juste, une réponse impossible",
+          "date": "12 août 2026",
+          "slug": "taxer-ia-1"
+        },
+        {
+          "numero": 44,
+          "titre": "Taxer l'IA : les pistes pragmatiques et pourquoi elles échouent",
+          "date": "12 août 2026",
+          "slug": "taxer-ia-2"
+        }
+      ],
+      "notes": 6,
+      "occurrences": 15
+    },
+    {
+      "id": "entreprise-liquide",
+      "concept": "Entreprise liquide",
+      "formes_cherchees": [
+        "entreprises? liquides?"
+      ],
+      "premiere_attestation": {
+        "numero": 23,
+        "titre": "Le temps de l'entreprise liquide",
+        "date": "17 juin 2026",
+        "slug": "entreprise-liquide",
+        "forme": "entreprise liquide",
+        "extrait": "Le temps de l'entreprise liquide",
+        "source": "https://pierrejeantribot.com/notes/#entreprise-liquide",
+        "fichier": "fr/entreprise-liquide.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 23,
+        "forme": "liquid enterprise",
+        "fichier": "en/entreprise-liquide.md"
+      },
+      "reprises": [
+        {
+          "numero": 43,
+          "titre": "Taxer l'IA : une question juste, une réponse impossible",
+          "date": "12 août 2026",
+          "slug": "taxer-ia-1"
+        },
+        {
+          "numero": 44,
+          "titre": "Taxer l'IA : les pistes pragmatiques et pourquoi elles échouent",
+          "date": "12 août 2026",
+          "slug": "taxer-ia-2"
+        }
+      ],
+      "notes": 3,
+      "occurrences": 10
+    },
+    {
+      "id": "gouvernement-augmente",
+      "concept": "Gouvernement augmenté",
+      "formes_cherchees": [
+        "gouvernements? augmentés?"
+      ],
+      "premiere_attestation": {
+        "numero": 28,
+        "titre": "Le temps du gouvernement augmenté",
+        "date": "24 juin 2026",
+        "slug": "gouvernement-augmente",
+        "forme": "gouvernement augmenté",
+        "extrait": "Le temps du gouvernement augmenté",
+        "source": "https://pierrejeantribot.com/notes/#gouvernement-augmente",
+        "fichier": "fr/gouvernement-augmente.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 28,
+        "forme": "augmented government",
+        "fichier": "en/gouvernement-augmente.md"
+      },
+      "reprises": [],
+      "notes": 1,
+      "occurrences": 3
+    },
+    {
+      "id": "souverainete-cognitive",
+      "concept": "Souveraineté cognitive",
+      "formes_cherchees": [
+        "souveraineté cognitive"
+      ],
+      "premiere_attestation": {
+        "numero": 31,
+        "titre": "La souveraineté cognitive commence à six ans",
+        "date": "3 juillet 2026",
+        "slug": "souverainete-six-ans",
+        "forme": "souveraineté cognitive",
+        "extrait": "La souveraineté cognitive commence à six ans",
+        "source": "https://pierrejeantribot.com/notes/#souverainete-six-ans",
+        "fichier": "fr/souverainete-six-ans.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 31,
+        "forme": "Cognitive sovereignty",
+        "fichier": "en/souverainete-six-ans.md"
+      },
+      "reprises": [
+        {
+          "numero": 33,
+          "titre": "La souveraineté cognitive",
+          "date": "18 juillet 2026",
+          "slug": "souverainete-cognitive"
+        },
+        {
+          "numero": 34,
+          "titre": "La souveraineté cognitive passe aussi par les catalogues",
+          "date": "18 juillet 2026",
+          "slug": "souverainete-catalogues"
+        },
+        {
+          "numero": 35,
+          "titre": "Réinvestir la souveraineté cognitive",
+          "date": "18 juillet 2026",
+          "slug": "reinvestir-souverainete"
+        },
+        {
+          "numero": 36,
+          "titre": "De destination à substrat",
+          "date": "26 juillet 2026",
+          "slug": "destination-substrat"
+        },
+        {
+          "numero": 42,
+          "titre": "Je travaille avec l'IA. Je le revendique",
+          "date": "12 août 2026",
+          "slug": "travailler-avec-ia"
+        },
+        {
+          "numero": 43,
+          "titre": "Taxer l'IA : une question juste, une réponse impossible",
+          "date": "12 août 2026",
+          "slug": "taxer-ia-1"
+        },
+        {
+          "numero": 47,
+          "titre": "AI for All : la Corée du Sud déploie ce que l'Europe débat",
+          "date": "28 août 2026",
+          "slug": "ai-for-all"
+        },
+        {
+          "numero": 51,
+          "titre": "L'IA n'a pas d'oreilles",
+          "date": "11 septembre 2026",
+          "slug": "ia-pas-oreilles"
+        },
+        {
+          "numero": 53,
+          "titre": "L'Airbus de l'IA",
+          "date": "13 septembre 2026",
+          "slug": "airbus-ia"
+        },
+        {
+          "numero": 59,
+          "titre": "Diffuser sans capturer",
+          "date": "27 septembre 2026",
+          "slug": "diffuser-sans-capturer"
+        },
+        {
+          "numero": 60,
+          "titre": "La sûreté sans l’avion",
+          "date": "1er octobre 2026",
+          "slug": "surete-sans-avion"
+        },
+        {
+          "numero": 72,
+          "titre": "Laurent Alexandre et Olivier Babeau, un duo de nostalgiques face à la présidentielle",
+          "date": "21 octobre 2026",
+          "slug": "nostalgiques-presidentielle"
+        },
+        {
+          "numero": 78,
+          "titre": "Le Fort Alamo cognitif",
+          "date": "17 novembre 2026",
+          "slug": "fort-alamo-cognitif"
+        },
+        {
+          "numero": 83,
+          "titre": "Vociférer et signer",
+          "date": "26 novembre 2026",
+          "slug": "vociferer-signer"
+        }
+      ],
+      "notes": 15,
+      "occurrences": 38
+    },
+    {
+      "id": "sanctuaire",
+      "concept": "Sanctuaire",
+      "formes_cherchees": [
+        "sanctuaires?"
+      ],
+      "premiere_attestation": {
+        "numero": 31,
+        "titre": "La souveraineté cognitive commence à six ans",
+        "date": "3 juillet 2026",
+        "slug": "souverainete-six-ans",
+        "forme": "sanctuaire",
+        "extrait": "Non parce que ses enfants seraient moins doués, mais parce que son école, prise entre sanctuaire républicain et fascination technophobe, n'a pas su décider si le numérique était un ennemi à tenir au seuil ou une matière à enseigner.",
+        "source": "https://pierrejeantribot.com/notes/#souverainete-six-ans",
+        "fichier": "fr/souverainete-six-ans.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 31,
+        "forme": "sanctuary",
+        "fichier": "en/souverainete-six-ans.md"
+      },
+      "reprises": [
+        {
+          "numero": 63,
+          "titre": "La sécession des sanctuaires",
+          "date": "4 octobre 2026",
+          "slug": "secession-sanctuaires"
+        },
+        {
+          "numero": 65,
+          "titre": "Le procès de Stravinsky",
+          "date": "6 octobre 2026",
+          "slug": "proces-stravinsky"
+        },
+        {
+          "numero": 76,
+          "titre": "La porte, la serrure et la plainte",
+          "date": "1 novembre 2026",
+          "slug": "porte-serrure-plainte"
+        }
+      ],
+      "notes": 4,
+      "occurrences": 10
+    },
+    {
+      "id": "commun-numerique",
+      "concept": "Commun numérique",
+      "formes_cherchees": [
+        "communs? numériques?"
+      ],
+      "premiere_attestation": {
+        "numero": 35,
+        "titre": "Réinvestir la souveraineté cognitive",
+        "date": "18 juillet 2026",
+        "slug": "reinvestir-souverainete",
+        "forme": "commun numérique",
+        "extrait": "La France a récemment lancé Argimi, portée conjointement par la BnF, l’INA et un consortium industriel — même logique de commun numérique francophone.",
+        "source": "https://pierrejeantribot.com/notes/#reinvestir-souverainete",
+        "fichier": "fr/reinvestir-souverainete.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 35,
+        "forme": "digital commons",
+        "fichier": "en/reinvestir-souverainete.md"
+      },
+      "reprises": [
+        {
+          "numero": 52,
+          "titre": "Le commun numérique",
+          "date": "11 septembre 2026",
+          "slug": "commun-numerique"
+        }
+      ],
+      "notes": 2,
+      "occurrences": 7
+    },
+    {
+      "id": "corpus-qui-repond",
+      "concept": "Corpus qui répond",
+      "formes_cherchees": [
+        "corpus qui répond",
+        "corpus répond"
+      ],
+      "premiere_attestation": {
+        "numero": 55,
+        "titre": "Ce qui change quand un corpus répond",
+        "date": "20 septembre 2026",
+        "slug": "corpus-qui-repond",
+        "forme": "corpus répond",
+        "extrait": "Ce qui change quand un corpus répond",
+        "source": "https://pierrejeantribot.com/notes/#corpus-qui-repond",
+        "fichier": "fr/corpus-qui-repond.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 55,
+        "forme": "corpus answers",
+        "fichier": "en/corpus-qui-repond.md"
+      },
+      "reprises": [
+        {
+          "numero": 69,
+          "titre": "Se rendre recoupable",
+          "date": "13 octobre 2026",
+          "slug": "se-rendre-recoupable"
+        },
+        {
+          "numero": 71,
+          "titre": "La couche oubliée",
+          "date": "18 octobre 2026",
+          "slug": "couche-oubliee"
+        }
+      ],
+      "notes": 3,
+      "occurrences": 4
+    },
+    {
+      "id": "estancieros",
+      "concept": "Estancieros",
+      "formes_cherchees": [
+        "estancieros?"
+      ],
+      "premiere_attestation": {
+        "numero": 56,
+        "titre": "L'instant argentin",
+        "date": "24 septembre 2026",
+        "slug": "instant-argentin",
+        "forme": "estancieros",
+        "extrait": "Les estancieros aussi tenaient le quota britannique pour une victoire arrachée.",
+        "source": "https://pierrejeantribot.com/notes/#instant-argentin",
+        "fichier": "fr/instant-argentin.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 56,
+        "forme": "estancieros",
+        "fichier": "en/instant-argentin.md"
+      },
+      "reprises": [
+        {
+          "numero": 61,
+          "titre": "Les estancieros du durable",
+          "date": "2 octobre 2026",
+          "slug": "estancieros-durable"
+        }
+      ],
+      "notes": 2,
+      "occurrences": 7
+    },
+    {
+      "id": "peage",
+      "concept": "Péage",
+      "formes_cherchees": [
+        "péages?"
+      ],
+      "premiere_attestation": {
+        "numero": 58,
+        "titre": "Le « en même temps » cognitif",
+        "date": "26 septembre 2026",
+        "slug": "en-meme-temps-cognitif",
+        "forme": "péage",
+        "extrait": "Non de la nuance — un péage, et le symptôme d'une économie qui a appris à mesurer la norme et désappris à voir la production.",
+        "source": "https://pierrejeantribot.com/notes/#en-meme-temps-cognitif",
+        "fichier": "fr/en-meme-temps-cognitif.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 58,
+        "forme": "toll",
+        "fichier": "en/en-meme-temps-cognitif.md"
+      },
+      "reprises": [
+        {
+          "numero": 66,
+          "titre": "Le péage et la source",
+          "date": "7 octobre 2026",
+          "slug": "peage-source"
+        },
+        {
+          "numero": 70,
+          "titre": "Tourisme et IA : qui tient la porte ?",
+          "date": "13 octobre 2026",
+          "slug": "tourisme-ia-porte"
+        },
+        {
+          "numero": 73,
+          "titre": "Le regard d'hier",
+          "date": "26 octobre 2026",
+          "slug": "regard-hier"
+        },
+        {
+          "numero": 74,
+          "titre": "La barrière et le flux",
+          "date": "26 octobre 2026",
+          "slug": "barriere-flux"
+        },
+        {
+          "numero": 75,
+          "titre": "Le fourre-tout et la source",
+          "date": "30 octobre 2026",
+          "slug": "fourre-tout-source"
+        },
+        {
+          "numero": 80,
+          "titre": "La vigie et le chèque",
+          "date": "18 novembre 2026",
+          "slug": "vigie-cheque"
+        }
+      ],
+      "notes": 7,
+      "occurrences": 18
+    },
+    {
+      "id": "mort-metadonnee",
+      "concept": "Mort de la métadonnée",
+      "formes_cherchees": [
+        "mort de la métadonnée"
+      ],
+      "premiere_attestation": {
+        "numero": 64,
+        "titre": "La mort de la métadonnée",
+        "date": "5 octobre 2026",
+        "slug": "mort-metadonnee",
+        "forme": "mort de la métadonnée",
+        "extrait": "La mort de la métadonnée",
+        "source": "https://pierrejeantribot.com/notes/#mort-metadonnee",
+        "fichier": "fr/mort-metadonnee.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 64,
+        "forme": "death of metadata",
+        "fichier": "en/mort-metadonnee.md"
+      },
+      "reprises": [],
+      "notes": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "artiste-lisible",
+      "concept": "Artiste lisible",
+      "formes_cherchees": [
+        "artistes? lisibles?"
+      ],
+      "premiere_attestation": {
+        "numero": 67,
+        "titre": "L’ère de l’artiste lisible",
+        "date": "7 octobre 2026",
+        "slug": "artiste-lisible",
+        "forme": "artiste lisible",
+        "extrait": "L’ère de l’artiste lisible",
+        "source": "https://pierrejeantribot.com/notes/#artiste-lisible",
+        "fichier": "fr/artiste-lisible.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 67,
+        "forme": "legible artist",
+        "fichier": "en/artiste-lisible.md"
+      },
+      "reprises": [
+        {
+          "numero": 71,
+          "titre": "La couche oubliée",
+          "date": "18 octobre 2026",
+          "slug": "couche-oubliee"
+        }
+      ],
+      "notes": 2,
+      "occurrences": 3
+    },
+    {
+      "id": "recoupable",
+      "concept": "Recoupable",
+      "formes_cherchees": [
+        "recoupab"
+      ],
+      "premiere_attestation": {
+        "numero": 69,
+        "titre": "Se rendre recoupable",
+        "date": "13 octobre 2026",
+        "slug": "se-rendre-recoupable",
+        "forme": "recoupab",
+        "extrait": "Se rendre recoupable",
+        "source": "https://pierrejeantribot.com/notes/#se-rendre-recoupable",
+        "fichier": "fr/se-rendre-recoupable.md"
+      },
+      "premiere_attestation_en": null,
+      "reprises": [
+        {
+          "numero": 80,
+          "titre": "La vigie et le chèque",
+          "date": "18 novembre 2026",
+          "slug": "vigie-cheque"
+        }
+      ],
+      "notes": 2,
+      "occurrences": 2
+    },
+    {
+      "id": "couche-oubliee",
+      "concept": "Couche oubliée",
+      "formes_cherchees": [
+        "couche oubliée"
+      ],
+      "premiere_attestation": {
+        "numero": 71,
+        "titre": "La couche oubliée",
+        "date": "18 octobre 2026",
+        "slug": "couche-oubliee",
+        "forme": "couche oubliée",
+        "extrait": "La couche oubliée",
+        "source": "https://pierrejeantribot.com/notes/#couche-oubliee",
+        "fichier": "fr/couche-oubliee.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 71,
+        "forme": "forgotten layer",
+        "fichier": "en/couche-oubliee.md"
+      },
+      "reprises": [],
+      "notes": 1,
+      "occurrences": 1
+    },
+    {
+      "id": "resolvabilite",
+      "concept": "Résolvabilité",
+      "formes_cherchees": [
+        "résolvabilité"
+      ],
+      "premiere_attestation": {
+        "numero": 77,
+        "titre": "L'enquêteur et le sous-sol",
+        "date": "1 novembre 2026",
+        "slug": "enqueteur-sous-sol",
+        "forme": "résolvabilité",
+        "extrait": "La résolvabilité n'est pas un gage de valeur.",
+        "source": "https://pierrejeantribot.com/notes/#enqueteur-sous-sol",
+        "fichier": "fr/enqueteur-sous-sol.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 77,
+        "forme": "Resolvability",
+        "fichier": "en/enqueteur-sous-sol.md"
+      },
+      "reprises": [
+        {
+          "numero": 81,
+          "titre": "Visible partout, résolvable nulle part",
+          "date": "20 novembre 2026",
+          "slug": "visible-resolvable"
+        },
+        {
+          "numero": 82,
+          "titre": "La charge et le gisement",
+          "date": "26 novembre 2026",
+          "slug": "charge-gisement"
+        },
+        {
+          "numero": 84,
+          "titre": "De l'institution visible à l'institution transparente",
+          "date": "28 novembre 2026",
+          "slug": "institution-transparente"
+        }
+      ],
+      "notes": 4,
+      "occurrences": 9
+    },
+    {
+      "id": "resolvable",
+      "concept": "Résolvable, résoluble",
+      "formes_cherchees": [
+        "résolvables?",
+        "résolubles?"
+      ],
+      "premiere_attestation": {
+        "numero": 77,
+        "titre": "L'enquêteur et le sous-sol",
+        "date": "1 novembre 2026",
+        "slug": "enqueteur-sous-sol",
+        "forme": "résoluble",
+        "extrait": "Une institution présente partout et concordante nulle part est moins résoluble qu'une petite structure dotée d'une forme de nom maîtrisée et d'une fiche d'autorité nette.",
+        "source": "https://pierrejeantribot.com/notes/#enqueteur-sous-sol",
+        "fichier": "fr/enqueteur-sous-sol.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 77,
+        "forme": "resolvable",
+        "fichier": "en/enqueteur-sous-sol.md"
+      },
+      "reprises": [
+        {
+          "numero": 80,
+          "titre": "La vigie et le chèque",
+          "date": "18 novembre 2026",
+          "slug": "vigie-cheque"
+        },
+        {
+          "numero": 81,
+          "titre": "Visible partout, résolvable nulle part",
+          "date": "20 novembre 2026",
+          "slug": "visible-resolvable"
+        },
+        {
+          "numero": 84,
+          "titre": "De l'institution visible à l'institution transparente",
+          "date": "28 novembre 2026",
+          "slug": "institution-transparente"
+        }
+      ],
+      "notes": 4,
+      "occurrences": 9
+    },
+    {
+      "id": "enqueteur",
+      "concept": "L’enquêteur (contre le projecteur)",
+      "formes_cherchees": [
+        "enquêteur"
+      ],
+      "premiere_attestation": {
+        "numero": 77,
+        "titre": "L'enquêteur et le sous-sol",
+        "date": "1 novembre 2026",
+        "slug": "enqueteur-sous-sol",
+        "forme": "enquêteur",
+        "extrait": "L'enquêteur et le sous-sol",
+        "source": "https://pierrejeantribot.com/notes/#enqueteur-sous-sol",
+        "fichier": "fr/enqueteur-sous-sol.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 77,
+        "forme": "investigator",
+        "fichier": "en/enqueteur-sous-sol.md"
+      },
+      "reprises": [],
+      "notes": 1,
+      "occurrences": 9
+    },
+    {
+      "id": "capital-inscription",
+      "concept": "Capital d’inscription",
+      "formes_cherchees": [
+        "capital d[’']inscription"
+      ],
+      "premiere_attestation": {
+        "numero": 77,
+        "titre": "L'enquêteur et le sous-sol",
+        "date": "1 novembre 2026",
+        "slug": "enqueteur-sous-sol",
+        "forme": "capital d'inscription",
+        "extrait": "L'outil a la neutralité apparente d'un dispositif technique et la fonction réelle d'une rente : il convertit un capital d'inscription accumulé en existence présente.",
+        "source": "https://pierrejeantribot.com/notes/#enqueteur-sous-sol",
+        "fichier": "fr/enqueteur-sous-sol.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 77,
+        "forme": "capital of inscription",
+        "fichier": "en/enqueteur-sous-sol.md"
+      },
+      "reprises": [],
+      "notes": 1,
+      "occurrences": 2
+    },
+    {
+      "id": "fort-alamo",
+      "concept": "Fort Alamo cognitif",
+      "formes_cherchees": [
+        "Fort Alamo"
+      ],
+      "premiere_attestation": {
+        "numero": 78,
+        "titre": "Le Fort Alamo cognitif",
+        "date": "17 novembre 2026",
+        "slug": "fort-alamo-cognitif",
+        "forme": "Fort Alamo",
+        "extrait": "Le Fort Alamo cognitif",
+        "source": "https://pierrejeantribot.com/notes/#fort-alamo-cognitif",
+        "fichier": "fr/fort-alamo-cognitif.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 78,
+        "forme": "cognitive Alamo",
+        "fichier": "en/fort-alamo-cognitif.md"
+      },
+      "reprises": [],
+      "notes": 1,
+      "occurrences": 3
+    },
+    {
+      "id": "charge-gisement",
+      "concept": "De charge à gisement",
+      "formes_cherchees": [
+        "de charge à gisement",
+        "charge et le gisement",
+        "gisement muet"
+      ],
+      "premiere_attestation": {
+        "numero": 82,
+        "titre": "La charge et le gisement",
+        "date": "26 novembre 2026",
+        "slug": "charge-gisement",
+        "forme": "charge et le gisement",
+        "extrait": "La charge et le gisement",
+        "source": "https://pierrejeantribot.com/notes/#charge-gisement",
+        "fichier": "fr/charge-gisement.md"
+      },
+      "premiere_attestation_en": null,
+      "reprises": [
+        {
+          "numero": 84,
+          "titre": "De l'institution visible à l'institution transparente",
+          "date": "28 novembre 2026",
+          "slug": "institution-transparente"
+        }
+      ],
+      "notes": 2,
+      "occurrences": 3
+    },
+    {
+      "id": "institution-transparente",
+      "concept": "Institution transparente",
+      "formes_cherchees": [
+        "institutions? transparentes?"
+      ],
+      "premiere_attestation": {
+        "numero": 84,
+        "titre": "De l'institution visible à l'institution transparente",
+        "date": "28 novembre 2026",
+        "slug": "institution-transparente",
+        "forme": "institution transparente",
+        "extrait": "De l'institution visible à l'institution transparente",
+        "source": "https://pierrejeantribot.com/notes/#institution-transparente",
+        "fichier": "fr/institution-transparente.md"
+      },
+      "premiere_attestation_en": {
+        "numero": 84,
+        "forme": "transparent institution",
+        "fichier": "en/institution-transparente.md"
+      },
+      "reprises": [],
+      "notes": 1,
+      "occurrences": 2
+    }
+  ]
+}
