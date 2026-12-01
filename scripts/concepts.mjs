@@ -30,6 +30,19 @@ const CONCEPTS = [
   { id: 'institution-transparente', fr: 'Institution transparente', formes: ['institutions? transparentes?'], en: ['transparent institutions?'] },
 ]
 
+// Papiers de recherche déposés sur Zenodo, et notions qu'ils emploient dans leur titre, leur résumé
+// ou leurs mots-clés (relevé du 1er décembre 2026 ; le texte intégral n'a pas été dépouillé).
+// La date est la date de publication déclarée ; tous ont été déposés sur Zenodo le 1er décembre 2026.
+const PAPIERS = [
+  { doi: '10.5281/zenodo.24709482', date: '2026-07-18', titre: 'Cognitive Sovereignty: Defining a Notion, Dating Its Conditions of Urgency', notions: ['souverainete-cognitive'] },
+  { doi: '10.5281/zenodo.24709480', date: '2026-07-18', titre: 'What Catalogs Do That Models Cannot: Selection, Classification and Mediation as a Stratum of Cognitive Sovereignty', notions: ['souverainete-cognitive'] },
+  { doi: '10.5281/zenodo.24709478', date: '2026-08-19', titre: 'Five Stages of the Public Discourse on Artificial Intelligence: An Analytical Grid for 2026', notions: ['souverainete-cognitive'] },
+  { doi: '10.5281/zenodo.24709484', date: '2026-08-30', titre: 'Why Classical Fiscal Instruments Fail Against AI: Impossibility of Taxation, Failure of Pragmatic Paths, and the Return of Extraterritorial Corporate Entities', notions: ['souverainete-cognitive'] },
+  { doi: '10.5281/zenodo.24709476', date: '2026-10-03', titre: 'Measuring AI Deployment: A Proposal for Four Vectors', notions: [] },
+  { doi: '10.5281/zenodo.24708582', date: '2026-11-20', titre: 'Visible Everywhere, Resolvable Nowhere: The Legibility of the Premium Catalog in the Age of Agents', notions: ['resolvabilite', 'resolvable', 'lisibilite', 'souverainete-cognitive'] },
+]
+const DOI_CORPUS = '10.5281/zenodo.24722947'
+
 const lireNotes = async lang => {
   const out = []
   for (const f of (await readdir(lang)).filter(f => f.endsWith('.md'))) {
@@ -74,18 +87,20 @@ const resultats = CONCEPTS.map(c => {
     premiere_attestation_en: hitsEn[0] ? { numero: hitsEn[0].numero, forme: hitsEn[0].forme, fichier: `en/${hitsEn[0].slug}.md` } : null,
     reprises: suite.map(h => ({ numero: h.numero, titre: h.titre, date: h.date, slug: h.slug })),
     notes: hits.length, occurrences: hits.reduce((s, h) => s + h.occurrences, 0),
+    papiers: PAPIERS.filter(x => x.notions.includes(c.id)).map(({ doi, date, titre }) => ({ doi, date, titre })),
   }
 }).filter(Boolean).sort((a, b) => a.premiere_attestation.numero - b.premiere_attestation.numero)
 
 await writeFile('concepts.json', JSON.stringify({
   auteur: 'Pierre-Jean Tribot', licence: 'CC BY 4.0', source: 'https://github.com/pjtribot-blip/pjt-notes',
   methode: 'Première note du corpus, dans l’ordre de publication, où le terme est attesté. La date est celle de publication portée par la note.',
-  notes_lues: fr.length, concepts: resultats,
+  doi: DOI_CORPUS, notes_lues: fr.length, concepts: resultats, papiers: PAPIERS,
 }, null, 2) + '\n')
 
 const md = [
   '# Frise des concepts', '',
   `${resultats.length} notions · ${fr.length} notes lues · Pierre-Jean Tribot · CC BY 4.0`, '',
+  `Corpus archivé sur Zenodo : [doi:${DOI_CORPUS}](https://doi.org/${DOI_CORPUS}) (toutes versions).`, '',
   'L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une notion apparaît : pour chacune, la première note du corpus où le terme est attesté, la phrase qui le porte, puis les notes qui le reprennent.', '',
   '*The [index](INDEX.md) says when a text was published. This page says when a concept appears: for each one, the first note of the corpus in which the term is attested, the sentence that carries it, and the later notes that take it up.*', '',
   '## Chronologie / Timeline', '',
@@ -98,10 +113,17 @@ const md = [
     `> ${r.premiere_attestation.extrait}`, '',
     r.premiere_attestation_en ? `*En anglais :* « ${r.premiere_attestation_en.forme} », [note n° ${r.premiere_attestation_en.numero}](${r.premiere_attestation_en.fichier}).` : null,
     r.premiere_attestation_en ? '' : null,
+    r.papiers.length ? `**Papiers (${r.papiers.length}) :** ` + r.papiers.map(x => `[${x.titre.split(':')[0]}](https://doi.org/${x.doi}), ${x.date}`).join(' · ') + '.' : null,
+    r.papiers.length ? '' : null,
     r.reprises.length ? `**Reprises (${r.reprises.length}) :** ` + r.reprises.map(h => `[n° ${h.numero}](fr/${h.slug}.md)`).join(' · ') + '.' : '**Reprises :** aucune à ce jour.', '',
   ]).filter(l => l !== null),
+  '## Papiers de recherche / Research papers', '',
+  'Les papiers déposés sur Zenodo, avec leur date de publication déclarée. Aucun n\u2019emploie une notion avant la note qui l\u2019atteste ci-dessus : sur les notions relevées, les notes précèdent les papiers.', '',
+  '| Date | Papier | Notions |', '|---|---|---|',
+  ...PAPIERS.map(x => `| ${x.date} | [${x.titre}](https://doi.org/${x.doi}) | ${x.notions.map(n => (resultats.find(r => r.id === n) || {}).concept).filter(Boolean).join(', ') || '—'} |`),
+  '',
   '## Méthode / Method', '',
-  'Chaque notion est cherchée dans le texte et le titre des notes françaises, sous les formes listées dans `scripts/concepts.mjs`. La première attestation est la note la plus ancienne, dans l’ordre de publication, qui contient l’une de ces formes. La date est celle de publication portée par la note ; les notes de mai 2026 ne sont datées qu’au mois. Depuis l’ouverture de ce dépôt, chaque ajout porte en plus une date de commit Git vérifiable. La page est régénérée par `node scripts/concepts.mjs` ; les mêmes données sont disponibles dans [`concepts.json`](concepts.json).', '',
+  'Chaque notion est cherchée dans le texte et le titre des notes françaises, sous les formes listées dans `scripts/concepts.mjs`. La première attestation est la note la plus ancienne, dans l’ordre de publication, qui contient l’une de ces formes. La date est celle de publication portée par la note ; les notes de mai 2026 ne sont datées qu’au mois. Depuis l’ouverture de ce dépôt, chaque ajout porte en plus une date de commit Git vérifiable. La page est régénérée par `node scripts/concepts.mjs` ; les mêmes données sont disponibles dans [`concepts.json`](concepts.json). Pour les papiers, seuls le titre, le résumé et les mots-clés ont été relevés.', '',
   'Une attestation date l’usage d’un terme dans ce corpus. Elle ne dit rien de son usage ailleurs.', '',
 ].join('\n')
 await writeFile('CONCEPTS.md', md)

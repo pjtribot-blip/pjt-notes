@@ -2,6 +2,8 @@
 
 22 notions · 84 notes lues · Pierre-Jean Tribot · CC BY 4.0
 
+Corpus archivé sur Zenodo : [doi:10.5281/zenodo.24722947](https://doi.org/10.5281/zenodo.24722947) (toutes versions).
+
 L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une notion apparaît : pour chacune, la première note du corpus où le terme est attesté, la phrase qui le porte, puis les notes qui le reprennent.
 
 *The [index](INDEX.md) says when a text was published. This page says when a concept appears: for each one, the first note of the corpus in which the term is attested, the sentence that carries it, and the later notes that take it up.*
@@ -53,6 +55,8 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 *En anglais :* « legibility », [note n° 3](en/programmation-donnee.md).
 
+**Papiers (1) :** [Visible Everywhere, Resolvable Nowhere](https://doi.org/10.5281/zenodo.24708582), 2026-11-20.
+
 **Reprises (7) :** [n° 7](fr/institution-voix.md) · [n° 8](fr/collection-catalogue.md) · [n° 41](fr/sacem-ia.md) · [n° 66](fr/peage-source.md) · [n° 67](fr/artiste-lisible.md) · [n° 69](fr/se-rendre-recoupable.md) · [n° 81](fr/visible-resolvable.md).
 
 ### <a id="operateur-augmente"></a>Opérateur augmenté
@@ -92,6 +96,8 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 > La souveraineté cognitive commence à six ans
 
 *En anglais :* « Cognitive sovereignty », [note n° 31](en/souverainete-six-ans.md).
+
+**Papiers (5) :** [Cognitive Sovereignty](https://doi.org/10.5281/zenodo.24709482), 2026-07-18 · [What Catalogs Do That Models Cannot](https://doi.org/10.5281/zenodo.24709480), 2026-07-18 · [Five Stages of the Public Discourse on Artificial Intelligence](https://doi.org/10.5281/zenodo.24709478), 2026-08-19 · [Why Classical Fiscal Instruments Fail Against AI](https://doi.org/10.5281/zenodo.24709484), 2026-08-30 · [Visible Everywhere, Resolvable Nowhere](https://doi.org/10.5281/zenodo.24708582), 2026-11-20.
 
 **Reprises (14) :** [n° 33](fr/souverainete-cognitive.md) · [n° 34](fr/souverainete-catalogues.md) · [n° 35](fr/reinvestir-souverainete.md) · [n° 36](fr/destination-substrat.md) · [n° 42](fr/travailler-avec-ia.md) · [n° 43](fr/taxer-ia-1.md) · [n° 47](fr/ai-for-all.md) · [n° 51](fr/ia-pas-oreilles.md) · [n° 53](fr/airbus-ia.md) · [n° 59](fr/diffuser-sans-capturer.md) · [n° 60](fr/surete-sans-avion.md) · [n° 72](fr/nostalgiques-presidentielle.md) · [n° 78](fr/fort-alamo-cognitif.md) · [n° 83](fr/vociferer-signer.md).
 
@@ -191,6 +197,8 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 *En anglais :* « Resolvability », [note n° 77](en/enqueteur-sous-sol.md).
 
+**Papiers (1) :** [Visible Everywhere, Resolvable Nowhere](https://doi.org/10.5281/zenodo.24708582), 2026-11-20.
+
 **Reprises (3) :** [n° 81](fr/visible-resolvable.md) · [n° 82](fr/charge-gisement.md) · [n° 84](fr/institution-transparente.md).
 
 ### <a id="resolvable"></a>Résolvable, résoluble
@@ -200,6 +208,8 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 > Une institution présente partout et concordante nulle part est moins résoluble qu'une petite structure dotée d'une forme de nom maîtrisée et d'une fiche d'autorité nette.
 
 *En anglais :* « resolvable », [note n° 77](en/enqueteur-sous-sol.md).
+
+**Papiers (1) :** [Visible Everywhere, Resolvable Nowhere](https://doi.org/10.5281/zenodo.24708582), 2026-11-20.
 
 **Reprises (3) :** [n° 80](fr/vigie-cheque.md) · [n° 81](fr/visible-resolvable.md) · [n° 84](fr/institution-transparente.md).
 
@@ -251,8 +261,21 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Reprises :** aucune à ce jour.
 
+## Papiers de recherche / Research papers
+
+Les papiers déposés sur Zenodo, avec leur date de publication déclarée. Aucun n’emploie une notion avant la note qui l’atteste ci-dessus : sur les notions relevées, les notes précèdent les papiers.
+
+| Date | Papier | Notions |
+|---|---|---|
+| 2026-07-18 | [Cognitive Sovereignty: Defining a Notion, Dating Its Conditions of Urgency](https://doi.org/10.5281/zenodo.24709482) | Souveraineté cognitive |
+| 2026-07-18 | [What Catalogs Do That Models Cannot: Selection, Classification and Mediation as a Stratum of Cognitive Sovereignty](https://doi.org/10.5281/zenodo.24709480) | Souveraineté cognitive |
+| 2026-08-19 | [Five Stages of the Public Discourse on Artificial Intelligence: An Analytical Grid for 2026](https://doi.org/10.5281/zenodo.24709478) | Souveraineté cognitive |
+| 2026-08-30 | [Why Classical Fiscal Instruments Fail Against AI: Impossibility of Taxation, Failure of Pragmatic Paths, and the Return of Extraterritorial Corporate Entities](https://doi.org/10.5281/zenodo.24709484) | Souveraineté cognitive |
+| 2026-10-03 | [Measuring AI Deployment: A Proposal for Four Vectors](https://doi.org/10.5281/zenodo.24709476) | — |
+| 2026-11-20 | [Visible Everywhere, Resolvable Nowhere: The Legibility of the Premium Catalog in the Age of Agents](https://doi.org/10.5281/zenodo.24708582) | Résolvabilité, Résolvable, résoluble, Lisibilité (par les machines), Souveraineté cognitive |
+
 ## Méthode / Method
 
-Chaque notion est cherchée dans le texte et le titre des notes françaises, sous les formes listées dans `scripts/concepts.mjs`. La première attestation est la note la plus ancienne, dans l’ordre de publication, qui contient l’une de ces formes. La date est celle de publication portée par la note ; les notes de mai 2026 ne sont datées qu’au mois. Depuis l’ouverture de ce dépôt, chaque ajout porte en plus une date de commit Git vérifiable. La page est régénérée par `node scripts/concepts.mjs` ; les mêmes données sont disponibles dans [`concepts.json`](concepts.json).
+Chaque notion est cherchée dans le texte et le titre des notes françaises, sous les formes listées dans `scripts/concepts.mjs`. La première attestation est la note la plus ancienne, dans l’ordre de publication, qui contient l’une de ces formes. La date est celle de publication portée par la note ; les notes de mai 2026 ne sont datées qu’au mois. Depuis l’ouverture de ce dépôt, chaque ajout porte en plus une date de commit Git vérifiable. La page est régénérée par `node scripts/concepts.mjs` ; les mêmes données sont disponibles dans [`concepts.json`](concepts.json). Pour les papiers, seuls le titre, le résumé et les mots-clés ont été relevés.
 
 Une attestation date l’usage d’un terme dans ce corpus. Elle ne dit rien de son usage ailleurs.

@@ -1,5 +1,7 @@
 # Notes — Pierre-Jean Tribot
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24722947.svg)](https://doi.org/10.5281/zenodo.24722947)
+
 Le corpus complet de mes notes éditoriales sur l'intelligence artificielle, la culture, l'édition et l'éducation — en Markdown, bilingue (FR / EN), ouvert.
 
 The complete corpus of my editorial notes on artificial intelligence, culture, publishing and education — in Markdown, bilingual (FR / EN), open.
