@@ -73,7 +73,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 17 juin 2026, note n° 23, [Le temps de l'entreprise liquide](fr/entreprise-liquide.md) ([site](https://pierrejeantribot.com/notes/#entreprise-liquide)).
 
-> Le temps de l'entreprise liquide
+> Sur deux figures qu'il faut distinguer — l'opérateur augmenté et l'entreprise liquide — et sur ce que leur combinaison change pour les États classiques.
 
 *En anglais :* « liquid enterprise », [note n° 23](en/entreprise-liquide.md).
 
@@ -83,7 +83,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 24 juin 2026, note n° 28, [Le temps du gouvernement augmenté](fr/gouvernement-augmente.md) ([site](https://pierrejeantribot.com/notes/#gouvernement-augmente)).
 
-> Le temps du gouvernement augmenté
+> Si cette troisième hypothèse est juste, alors le silence européen sur le gouvernement augmenté n'est pas un retard.
 
 *En anglais :* « augmented government », [note n° 28](en/gouvernement-augmente.md).
 
@@ -93,7 +93,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 3 juillet 2026, note n° 31, [La souveraineté cognitive commence à six ans](fr/souverainete-six-ans.md) ([site](https://pierrejeantribot.com/notes/#souverainete-six-ans)).
 
-> La souveraineté cognitive commence à six ans
+> D'où la formule : la souveraineté cognitive commence à six ans.
 
 *En anglais :* « Cognitive sovereignty », [note n° 31](en/souverainete-six-ans.md).
 
@@ -125,7 +125,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 20 septembre 2026, note n° 55, [Ce qui change quand un corpus répond](fr/corpus-qui-repond.md) ([site](https://pierrejeantribot.com/notes/#corpus-qui-repond)).
 
-> Ce qui change quand un corpus répond
+> Préférer les corpus qui répondent à partir de quelque chose — et qui savent dire « je ne sais pas ».
 
 *En anglais :* « corpus answers », [note n° 55](en/corpus-qui-repond.md).
 
@@ -165,7 +165,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 7 octobre 2026, note n° 67, [L’ère de l’artiste lisible](fr/artiste-lisible.md) ([site](https://pierrejeantribot.com/notes/#artiste-lisible)).
 
-> L’ère de l’artiste lisible
+> L’artiste lisible occupe exactement cette position.
 
 *En anglais :* « legible artist », [note n° 67](en/artiste-lisible.md).
 
@@ -217,7 +217,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 1 novembre 2026, note n° 77, [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) ([site](https://pierrejeantribot.com/notes/#enqueteur-sous-sol)).
 
-> L'enquêteur et le sous-sol
+> Le projecteur a cédé la place à l'enquêteur.
 
 *En anglais :* « investigator », [note n° 77](en/enqueteur-sous-sol.md).
 
@@ -237,7 +237,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 17 novembre 2026, note n° 78, [Le Fort Alamo cognitif](fr/fort-alamo-cognitif.md) ([site](https://pierrejeantribot.com/notes/#fort-alamo-cognitif)).
 
-> Le Fort Alamo cognitif
+> Et comme toute pensée du retranchement finit par se chercher une forteresse, celle-ci a trouvé la sienne — sans le savoir, elle rejoue le Fort Alamo.
 
 *En anglais :* « cognitive Alamo », [note n° 78](en/fort-alamo-cognitif.md).
 
@@ -247,7 +247,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 26 novembre 2026, note n° 82, [La charge et le gisement](fr/charge-gisement.md) ([site](https://pierrejeantribot.com/notes/#charge-gisement)).
 
-> La charge et le gisement
+> Le monde autour de lui a changé de régime, et l'a fait passer de charge à gisement.
 
 **Reprises (1) :** [n° 84](fr/institution-transparente.md).
 
@@ -255,7 +255,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Première attestation :** 28 novembre 2026, note n° 84, [De l'institution visible à l'institution transparente](fr/institution-transparente.md) ([site](https://pierrejeantribot.com/notes/#institution-transparente)).
 
-> De l'institution visible à l'institution transparente
+> C'est le passage que ce texte nomme : de l'institution visible à l'institution transparente.
 
 *En anglais :* « transparent institution », [note n° 84](en/institution-transparente.md).
 

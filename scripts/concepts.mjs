@@ -69,7 +69,15 @@ const chercher = (notes, formes) => {
   return notes.map(n => {
     const m = re.exec(n.corps + '\n' + n.titre)
     if (!m) return null
-    return { numero: n.numero, slug: n.slug, date: n.date, titre: n.titre, occurrences: (n.corps.match(reG) || []).length || 1, forme: m[0], extrait: m.index < n.corps.length ? phrase(n.corps, m.index) : n.titre }
+    // L'extrait est la première phrase du texte qui porte le terme : on saute les lignes de titre (#) et la reprise du titre.
+    let extrait = n.titre
+    for (const x of n.corps.matchAll(reG)) {
+      const ligne = n.corps.slice(n.corps.lastIndexOf('\n', x.index) + 1, x.index)
+      if (/^\s*#/.test(ligne)) continue
+      const ph = phrase(n.corps, x.index)
+      if (ph && ph !== n.titre.trim() && ph.length > n.titre.length + 5) { extrait = ph; break }
+    }
+    return { numero: n.numero, slug: n.slug, date: n.date, titre: n.titre, occurrences: (n.corps.match(reG) || []).length || 1, forme: m[0], extrait }
   }).filter(Boolean)
 }
 
