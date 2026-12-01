@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Pour citer ce corpus ou l'une de ses notes. / To cite this corpus or one of its notes."
+type: dataset
+title: "Notes — Pierre-Jean Tribot : corpus des notes éditoriales sur l'intelligence artificielle, la culture, l'édition et l'éducation (FR / EN)"
+authors:
+  - family-names: Tribot
+    given-names: Pierre-Jean
+    orcid: "https://orcid.org/0009-0002-0112-4155"
+license: CC-BY-4.0
+repository-code: "https://github.com/pjtribot-blip/pjt-notes"
+url: "https://pierrejeantribot.com/notes/"
+keywords:
+  - intelligence artificielle
+  - souveraineté cognitive
+  - résolvabilité
+  - culture
