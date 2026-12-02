@@ -4,7 +4,7 @@
   "source": "https://github.com/pjtribot-blip/pjt-notes",
   "methode": "Première note du corpus, dans l’ordre de publication, où le terme est attesté. La date est celle de publication portée par la note.",
   "doi": "10.5281/zenodo.24722947",
-  "notes_lues": 84,
+  "notes_lues": 85,
   "concepts": [
     {
       "id": "decouvrabilite",
@@ -688,10 +688,16 @@
           "titre": "La vigie et le chèque",
           "date": "18 novembre 2026",
           "slug": "vigie-cheque"
+        },
+        {
+          "numero": 85,
+          "titre": "L'Art déco, notice par notice",
+          "date": "2 décembre 2026",
+          "slug": "art-deco-belgique"
         }
       ],
-      "notes": 2,
-      "occurrences": 2,
+      "notes": 3,
+      "occurrences": 3,
       "papiers": []
     },
     {
@@ -715,9 +721,16 @@
         "forme": "forgotten layer",
         "fichier": "en/couche-oubliee.md"
       },
-      "reprises": [],
-      "notes": 1,
-      "occurrences": 1,
+      "reprises": [
+        {
+          "numero": 85,
+          "titre": "L'Art déco, notice par notice",
+          "date": "2 décembre 2026",
+          "slug": "art-deco-belgique"
+        }
+      ],
+      "notes": 2,
+      "occurrences": 2,
       "papiers": []
     },
     {

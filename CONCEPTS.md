@@ -1,6 +1,6 @@
 # Frise des concepts
 
-22 notions · 84 notes lues · Pierre-Jean Tribot · CC BY 4.0
+22 notions · 85 notes lues · Pierre-Jean Tribot · CC BY 4.0
 
 Corpus archivé sur Zenodo : [doi:10.5281/zenodo.24722947](https://doi.org/10.5281/zenodo.24722947) (toutes versions).
 
@@ -25,8 +25,8 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 | 26 septembre 2026 | [Péage](#peage) | n° 58 — [Le « en même temps » cognitif](fr/en-meme-temps-cognitif.md) | 6 |
 | 5 octobre 2026 | [Mort de la métadonnée](#mort-metadonnee) | n° 64 — [La mort de la métadonnée](fr/mort-metadonnee.md) | 0 |
 | 7 octobre 2026 | [Artiste lisible](#artiste-lisible) | n° 67 — [L’ère de l’artiste lisible](fr/artiste-lisible.md) | 1 |
-| 13 octobre 2026 | [Recoupable](#recoupable) | n° 69 — [Se rendre recoupable](fr/se-rendre-recoupable.md) | 1 |
-| 18 octobre 2026 | [Couche oubliée](#couche-oubliee) | n° 71 — [La couche oubliée](fr/couche-oubliee.md) | 0 |
+| 13 octobre 2026 | [Recoupable](#recoupable) | n° 69 — [Se rendre recoupable](fr/se-rendre-recoupable.md) | 2 |
+| 18 octobre 2026 | [Couche oubliée](#couche-oubliee) | n° 71 — [La couche oubliée](fr/couche-oubliee.md) | 1 |
 | 1 novembre 2026 | [Résolvabilité](#resolvabilite) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 3 |
 | 1 novembre 2026 | [Résolvable, résoluble](#resolvable) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 3 |
 | 1 novembre 2026 | [L’enquêteur (contre le projecteur)](#enqueteur) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 0 |
@@ -177,7 +177,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 > Se rendre recoupable
 
-**Reprises (1) :** [n° 80](fr/vigie-cheque.md).
+**Reprises (2) :** [n° 80](fr/vigie-cheque.md) · [n° 85](fr/art-deco-belgique.md).
 
 ### <a id="couche-oubliee"></a>Couche oubliée
 
@@ -187,7 +187,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 *En anglais :* « forgotten layer », [note n° 71](en/couche-oubliee.md).
 
-**Reprises :** aucune à ce jour.
+**Reprises (1) :** [n° 85](fr/art-deco-belgique.md).
 
 ### <a id="resolvabilite"></a>Résolvabilité
 
