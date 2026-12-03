@@ -1,6 +1,6 @@
 # Frise des concepts
 
-22 notions · 87 notes lues · Pierre-Jean Tribot · CC BY 4.0
+22 notions · 88 notes lues · Pierre-Jean Tribot · CC BY 4.0
 
 Corpus archivé sur Zenodo : [doi:10.5281/zenodo.24722947](https://doi.org/10.5281/zenodo.24722947) (toutes versions).
 

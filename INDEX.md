@@ -1,9 +1,10 @@
 # Notes — index
 
-87 notes · Pierre-Jean Tribot · CC BY 4.0
+88 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 88 | Le Bon, la Brute et l'appel d'offres | 3 décembre 2026 | [fr](fr/bon-brute-appel-offres.md) | [en](en/bon-brute-appel-offres.md) |
 | 87 | Six cents affirmations | 3 décembre 2026 | [fr](fr/six-cents-affirmations.md) | [en](en/six-cents-affirmations.md) |
 | 86 | Avec et sans le socle | 3 décembre 2026 | [fr](fr/avec-sans-socle.md) | [en](en/avec-sans-socle.md) |
 | 85 | L'Art déco, notice par notice | 2 décembre 2026 | [fr](fr/art-deco-belgique.md) | [en](en/art-deco-belgique.md) |
