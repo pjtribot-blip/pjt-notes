@@ -61,7 +61,7 @@ To whoever claims that Europe has no choice, two answers have thus been given. T
 - 5. Dealroom, after Het Financieele Dagblad, "Palantir CEO Karp dismisses Europe's AI rules." https://dealroom.co/news/176896-palantir-ceo-karp-dismisses-europe-s-ai-rules-calls-policymakers-half-id/
 - 6. Regulation (EU) 2026/1744, the "digital AI omnibus," in force 27 July 2026: the Annex III high-risk obligations postponed from 2 August 2026 to 2 December 2027. Analysis by White & Case. https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act
 - 7. Mario Draghi, The Future of European Competitiveness, report to the European Commission, September 2024.
-- 8. Based on the German, French and English-language press consulted as of 3 December 2026; to be updated before publication.
+- 8. German, French, Dutch and English-language press and European Commission statements consulted as of 3 December 2026: no response to these remarks from a European government or the Commission was found.
 - 9. Business Insider, carried by AOL, "Palantir CEO Alex Karp praises Saudi engineers and takes a swipe at Europe," May 2025. https://www.aol.com/palantir-ceo-alex-karp-praises-041701785.html
 - 10. Observatoire des multinationales, after an August 2025 Euractiv tally, "Intelligence, military, healthcare, business… Palantir makes headway into Europe," 5 June 2026. https://multinationales.org/en/investigations/the-reactionary-international-285/intelligence-military-healthcare-business-palantir-makes-headway-into-europe
 - 11. ASML, press release "ASML, Mistral AI enter strategic partnership," 9 September 2025. https://www.asml.com/en/news/press-releases/2025/asml-mistral-ai-enter-strategic-partnership
