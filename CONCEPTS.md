@@ -1,6 +1,6 @@
 # Frise des concepts
 
-22 notions · 85 notes lues · Pierre-Jean Tribot · CC BY 4.0
+22 notions · 86 notes lues · Pierre-Jean Tribot · CC BY 4.0
 
 Corpus archivé sur Zenodo : [doi:10.5281/zenodo.24722947](https://doi.org/10.5281/zenodo.24722947) (toutes versions).
 
@@ -26,7 +26,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 | 5 octobre 2026 | [Mort de la métadonnée](#mort-metadonnee) | n° 64 — [La mort de la métadonnée](fr/mort-metadonnee.md) | 0 |
 | 7 octobre 2026 | [Artiste lisible](#artiste-lisible) | n° 67 — [L’ère de l’artiste lisible](fr/artiste-lisible.md) | 1 |
 | 13 octobre 2026 | [Recoupable](#recoupable) | n° 69 — [Se rendre recoupable](fr/se-rendre-recoupable.md) | 2 |
-| 18 octobre 2026 | [Couche oubliée](#couche-oubliee) | n° 71 — [La couche oubliée](fr/couche-oubliee.md) | 1 |
+| 18 octobre 2026 | [Couche oubliée](#couche-oubliee) | n° 71 — [La couche oubliée](fr/couche-oubliee.md) | 2 |
 | 1 novembre 2026 | [Résolvabilité](#resolvabilite) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 3 |
 | 1 novembre 2026 | [Résolvable, résoluble](#resolvable) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 3 |
 | 1 novembre 2026 | [L’enquêteur (contre le projecteur)](#enqueteur) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 0 |
@@ -187,7 +187,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 *En anglais :* « forgotten layer », [note n° 71](en/couche-oubliee.md).
 
-**Reprises (1) :** [n° 85](fr/art-deco-belgique.md).
+**Reprises (2) :** [n° 85](fr/art-deco-belgique.md) · [n° 86](fr/avec-sans-socle.md).
 
 ### <a id="resolvabilite"></a>Résolvabilité
 

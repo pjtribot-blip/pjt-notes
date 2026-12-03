@@ -1,9 +1,10 @@
 # Notes — index
 
-85 notes · Pierre-Jean Tribot · CC BY 4.0
+86 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 86 | Avec et sans le socle | 3 décembre 2026 | [fr](fr/avec-sans-socle.md) | [en](en/avec-sans-socle.md) |
 | 85 | L'Art déco, notice par notice | 2 décembre 2026 | [fr](fr/art-deco-belgique.md) | [en](en/art-deco-belgique.md) |
 | 84 | De l'institution visible à l'institution transparente | 28 novembre 2026 | [fr](fr/institution-transparente.md) | [en](en/institution-transparente.md) |
 | 83 | Vociférer et signer | 26 novembre 2026 | [fr](fr/vociferer-signer.md) | [en](en/vociferer-signer.md) |
