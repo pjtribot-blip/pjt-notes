@@ -1,9 +1,10 @@
 # Notes — index
 
-89 notes · Pierre-Jean Tribot · CC BY 4.0
+90 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 90 | Des décisions qui tiennent, un récit qui se retourne | 8 décembre 2026 | [fr](fr/barometre-releve-decembre-2026.md) | [en](en/barometre-releve-decembre-2026.md) |
 | 89 | Le joyau et le royaume | 6 décembre 2026 | [fr](fr/joyau-royaume.md) | [en](en/joyau-royaume.md) |
 | 88 | Le Bon, la Brute et l'appel d'offres | 3 décembre 2026 | [fr](fr/bon-brute-appel-offres.md) | [en](en/bon-brute-appel-offres.md) |
 | 87 | Six cents affirmations | 3 décembre 2026 | [fr](fr/six-cents-affirmations.md) | [en](en/six-cents-affirmations.md) |
