@@ -4,7 +4,7 @@
   "source": "https://github.com/pjtribot-blip/pjt-notes",
   "methode": "Première note du corpus, dans l’ordre de publication, où le terme est attesté. La date est celle de publication portée par la note.",
   "doi": "10.5281/zenodo.24722947",
-  "notes_lues": 90,
+  "notes_lues": 92,
   "concepts": [
     {
       "id": "decouvrabilite",
@@ -121,10 +121,16 @@
           "titre": "Visible partout, résolvable nulle part",
           "date": "20 novembre 2026",
           "slug": "visible-resolvable"
+        },
+        {
+          "numero": 92,
+          "titre": "Le chez-soi de l’artiste",
+          "date": "10 décembre 2026",
+          "slug": "chez-soi-artiste"
         }
       ],
-      "notes": 8,
-      "occurrences": 19,
+      "notes": 9,
+      "occurrences": 20,
       "papiers": [
         {
           "doi": "10.5281/zenodo.24708582",
@@ -600,10 +606,16 @@
           "titre": "La vigie et le chèque",
           "date": "18 novembre 2026",
           "slug": "vigie-cheque"
+        },
+        {
+          "numero": 92,
+          "titre": "Le chez-soi de l’artiste",
+          "date": "10 décembre 2026",
+          "slug": "chez-soi-artiste"
         }
       ],
-      "notes": 7,
-      "occurrences": 18,
+      "notes": 8,
+      "occurrences": 19,
       "papiers": []
     },
     {
@@ -778,10 +790,22 @@
           "titre": "De l'institution visible à l'institution transparente",
           "date": "28 novembre 2026",
           "slug": "institution-transparente"
+        },
+        {
+          "numero": 91,
+          "titre": "Le sceau et l’oubli",
+          "date": "9 décembre 2026",
+          "slug": "sceau-et-oubli"
+        },
+        {
+          "numero": 92,
+          "titre": "Le chez-soi de l’artiste",
+          "date": "10 décembre 2026",
+          "slug": "chez-soi-artiste"
         }
       ],
-      "notes": 4,
-      "occurrences": 9,
+      "notes": 6,
+      "occurrences": 11,
       "papiers": [
         {
           "doi": "10.5281/zenodo.24708582",
@@ -830,10 +854,16 @@
           "titre": "De l'institution visible à l'institution transparente",
           "date": "28 novembre 2026",
           "slug": "institution-transparente"
+        },
+        {
+          "numero": 92,
+          "titre": "Le chez-soi de l’artiste",
+          "date": "10 décembre 2026",
+          "slug": "chez-soi-artiste"
         }
       ],
-      "notes": 4,
-      "occurrences": 9,
+      "notes": 5,
+      "occurrences": 13,
       "papiers": [
         {
           "doi": "10.5281/zenodo.24708582",
