@@ -1,0 +1,36 @@
+---
+title: "The return of the toll booth (II) — Denmark"
+subtitle: "Enrolment by default. Second station. Denmark has given the toll booth its most accomplished legal form: the extended collective licence, which enrols you in the scheme without your having signed anything. Its real scope reveals, better than a failure would, that there is no market to frame."
+slug: guichet-danemark
+date: "19 december 2026"
+number: 95
+lang: en
+author: Pierre-Jean Tribot
+source: https://pierrejeantribot.com/notes/#guichet-danemark
+license: CC-BY-4.0
+---
+
+# The return of the toll booth (II) — Denmark
+
+*Enrolment by default. Second station. Denmark has given the toll booth its most accomplished legal form: the extended collective licence, which enrols you in the scheme without your having signed anything. Its real scope reveals, better than a failure would, that there is no market to frame.*
+
+Where the United Kingdom builds a counter, Denmark has found a form of law. It is the extended collective licence, the *aftalelicens*, a mechanism peculiar to the Nordic countries whose principle is as follows: a collective management organisation representing a substantial share of the rightsholders in a field negotiates a licence with a user, and the law then extends the effect of that agreement to all the rightsholders in the field — including those who are not members of the organisation and have never signed anything. Non-members keep a right to opt out, but by default they are in. That is the whole meaning of the word "extended": the agreement spills beyond those who concluded it to apply to those who were not at the table.
+
+The fact is recent. On 8 December 2025, the Danish Ministry of Culture gave its first approval to an extended collective licence covering text and data mining and the use of works in artificial intelligence tools, for the collective management organisation Tekst & Node. The scheme is presented as the elegant answer to the rights puzzle: a single counterpart, a single contract, near-total coverage of the repertoire, the problem of orphan works dissolved at a stroke. The Nordic tradition has been running this mechanism for decades for photocopying or broadcasting, and rather well, at the scale of mass uses. Hence the temptation to brandish it today as the model for the whole of Europe.
+
+But one has to look at the real scope of this approval, because it says what matters. It does not cover the large-scale training of generative models. It covers the internal use of artificial intelligence tools: the school agreements and the workplace licence, that is, the copying of protected Danish works carried out as input into AI tools within schools and companies, with rightsholders keeping the possibility of an individual prohibition. And when, in July 2026, the same organisation obtained a new approval — for the online encyclopaedia lex.dk — the decision took care to specify that the agreement permitted neither digital reproduction, nor storage, nor making available in connection with generative artificial intelligence. Europe's first AI toll booth, in its most accomplished form, thus frames a modest, bureaucratic use, miles away from the great training market invoked everywhere — and explicitly refrains from touching it. The "commercialisation of copyright in connection with AI" begins with its narrowest scope: this is not a detail, but a symptom.
+
+The mechanism also harbours an inconsistency that its promoters struggle to conceal: the double opt-out. The text and data mining exception, transposed into Danish law, already allows the rightsholder to reserve his rights, that is, to opt out. Yet Danish rightsholders — music collecting societies, publishers, the public broadcaster, large press groups — have widely exercised that opt-out. The extended collective licence therefore serves only to cover situations where one has precisely opted out of the exception; and one can still opt out of the collective licence itself. A double opt-out, a system chasing its own tail. The model in reality offers only a binary choice: exclusion or unremunerated use — which the European Parliament, in a resolution of March 2026, deems insufficient.
+
+Yet it is there, in enrolment by default, that the heaviest effect lies for those who actually produce. The rightsholder is taken on board without having signed anything, and it is up to him to opt out — an active step that most are unaware of or never take. It is decided for him that his catalogue goes into the common pot, at a price he did not set, under a distribution key he does not control. The independent publisher who would have chosen openness — giving access in order to capture the value it triggers downstream — finds himself enrolled automatically in a regime that flatly contradicts his strategy. The toll booth then ceases to be an offer one can refuse and becomes a regime to which one belongs from the outset. It is not a neutral scheme that pays little; it is a soft expropriation, sold as protection.
+
+There remains the point that the Danish scope throws into stark relief. Collective licensing for AI training remains rare in Europe, and when a first approval appears, it concerns internal use in the classroom and the office, not the global market everyone talks about. The mechanism elegantly solves a supply problem — how to present a repertoire that is covered and ready to license — but it creates neither demand nor price. It puts fine legal wrapping on a parcel that nobody is obliged to buy and that, at full price, nobody will buy: the labs that matter already have the material, negotiate directly what has value, and have no reason to go through a Nordic toll booth for substitutable repertoire.
+
+Denmark thus offers the finest demonstration in the series. It does not botch the toll booth through clumsiness — it has brought it to formal perfection, down to the automatic enrolment of all rightsholders. And it is that very perfection that betrays the void: the case was built, the right defined, collection and distribution organised, before checking that there was a jewel to sell and a buyer to acquire it. The most accomplished form of the toll is also the one that shows, by its scope, that behind it there is no market equal to the apparatus deployed.
+
+## Sources
+
+- First approval of an extended collective licence on text and data mining and AI, and the double opt-out mechanism (IRIS, European Audiovisual Observatory). https://merlin.obs.coe.int/article/10505
+- Approval of Tekst & Node for internal use of AI tools, 8 December 2025 (Danish Ministry of Culture). https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Aftalelicensgodkendelser/Generelle/Tekst___Node_-_OHL____50__stk._4__jf.____50__stk_2.pdf
+- Later approval (lex.dk encyclopaedia) excluding reproduction, storage and making available for generative AI, 17 July 2026 (Danish Ministry of Culture). https://kum.dk/fileadmin/_kum/2_Kulturomraader/Ophavsret/Aftalelicensgodkendelser/Generelle/2026-07-17-Afgoerelse_om_aftalelicens_-_Tekst___Node.pdf
+- Inadequacy of the opt-out model, European Parliament resolution of March 2026 (legal analysis). https://legalblogs.wolterskluwer.com/copyright-blog/collective-licensing-for-gen-ai-training-feasible-or-flawed-part-1/

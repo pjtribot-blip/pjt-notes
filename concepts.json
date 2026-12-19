@@ -4,7 +4,7 @@
   "source": "https://github.com/pjtribot-blip/pjt-notes",
   "methode": "Première note du corpus, dans l’ordre de publication, où le terme est attesté. La date est celle de publication portée par la note.",
   "doi": "10.5281/zenodo.24722947",
-  "notes_lues": 92,
+  "notes_lues": 95,
   "concepts": [
     {
       "id": "decouvrabilite",
@@ -612,10 +612,28 @@
           "titre": "Le chez-soi de l’artiste",
           "date": "10 décembre 2026",
           "slug": "chez-soi-artiste"
+        },
+        {
+          "numero": 93,
+          "titre": "Le retour du guichet",
+          "date": "19 décembre 2026",
+          "slug": "retour-guichet"
+        },
+        {
+          "numero": 94,
+          "titre": "Le retour du guichet (I) — Royaume-Uni",
+          "date": "19 décembre 2026",
+          "slug": "guichet-royaume-uni"
+        },
+        {
+          "numero": 95,
+          "titre": "Le retour du guichet (II) — Danemark",
+          "date": "19 décembre 2026",
+          "slug": "guichet-danemark"
         }
       ],
-      "notes": 8,
-      "occurrences": 19,
+      "notes": 11,
+      "occurrences": 26,
       "papiers": []
     },
     {
@@ -802,10 +820,22 @@
           "titre": "Le chez-soi de l’artiste",
           "date": "10 décembre 2026",
           "slug": "chez-soi-artiste"
+        },
+        {
+          "numero": 93,
+          "titre": "Le retour du guichet",
+          "date": "19 décembre 2026",
+          "slug": "retour-guichet"
+        },
+        {
+          "numero": 94,
+          "titre": "Le retour du guichet (I) — Royaume-Uni",
+          "date": "19 décembre 2026",
+          "slug": "guichet-royaume-uni"
         }
       ],
-      "notes": 6,
-      "occurrences": 11,
+      "notes": 8,
+      "occurrences": 13,
       "papiers": [
         {
           "doi": "10.5281/zenodo.24708582",
@@ -860,10 +890,16 @@
           "titre": "Le chez-soi de l’artiste",
           "date": "10 décembre 2026",
           "slug": "chez-soi-artiste"
+        },
+        {
+          "numero": 93,
+          "titre": "Le retour du guichet",
+          "date": "19 décembre 2026",
+          "slug": "retour-guichet"
         }
       ],
-      "notes": 5,
-      "occurrences": 13,
+      "notes": 6,
+      "occurrences": 14,
       "papiers": [
         {
           "doi": "10.5281/zenodo.24708582",

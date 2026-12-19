@@ -1,6 +1,6 @@
 # Frise des concepts
 
-22 notions · 92 notes lues · Pierre-Jean Tribot · CC BY 4.0
+22 notions · 95 notes lues · Pierre-Jean Tribot · CC BY 4.0
 
 Corpus archivé sur Zenodo : [doi:10.5281/zenodo.24722947](https://doi.org/10.5281/zenodo.24722947) (toutes versions).
 
@@ -22,13 +22,13 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 | 18 juillet 2026 | [Commun numérique](#commun-numerique) | n° 35 — [Réinvestir la souveraineté cognitive](fr/reinvestir-souverainete.md) | 1 |
 | 20 septembre 2026 | [Corpus qui répond](#corpus-qui-repond) | n° 55 — [Ce qui change quand un corpus répond](fr/corpus-qui-repond.md) | 2 |
 | 24 septembre 2026 | [Estancieros](#estancieros) | n° 56 — [L'instant argentin](fr/instant-argentin.md) | 1 |
-| 26 septembre 2026 | [Péage](#peage) | n° 58 — [Le « en même temps » cognitif](fr/en-meme-temps-cognitif.md) | 7 |
+| 26 septembre 2026 | [Péage](#peage) | n° 58 — [Le « en même temps » cognitif](fr/en-meme-temps-cognitif.md) | 10 |
 | 5 octobre 2026 | [Mort de la métadonnée](#mort-metadonnee) | n° 64 — [La mort de la métadonnée](fr/mort-metadonnee.md) | 0 |
 | 7 octobre 2026 | [Artiste lisible](#artiste-lisible) | n° 67 — [L’ère de l’artiste lisible](fr/artiste-lisible.md) | 1 |
 | 13 octobre 2026 | [Recoupable](#recoupable) | n° 69 — [Se rendre recoupable](fr/se-rendre-recoupable.md) | 2 |
 | 18 octobre 2026 | [Couche oubliée](#couche-oubliee) | n° 71 — [La couche oubliée](fr/couche-oubliee.md) | 2 |
-| 1 novembre 2026 | [Résolvabilité](#resolvabilite) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 5 |
-| 1 novembre 2026 | [Résolvable, résoluble](#resolvable) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 4 |
+| 1 novembre 2026 | [Résolvabilité](#resolvabilite) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 7 |
+| 1 novembre 2026 | [Résolvable, résoluble](#resolvable) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 5 |
 | 1 novembre 2026 | [L’enquêteur (contre le projecteur)](#enqueteur) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 0 |
 | 1 novembre 2026 | [Capital d’inscription](#capital-inscription) | n° 77 — [L'enquêteur et le sous-sol](fr/enqueteur-sous-sol.md) | 0 |
 | 17 novembre 2026 | [Fort Alamo cognitif](#fort-alamo) | n° 78 — [Le Fort Alamo cognitif](fr/fort-alamo-cognitif.md) | 0 |
@@ -149,7 +149,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 *En anglais :* « toll », [note n° 58](en/en-meme-temps-cognitif.md).
 
-**Reprises (7) :** [n° 66](fr/peage-source.md) · [n° 70](fr/tourisme-ia-porte.md) · [n° 73](fr/regard-hier.md) · [n° 74](fr/barriere-flux.md) · [n° 75](fr/fourre-tout-source.md) · [n° 80](fr/vigie-cheque.md) · [n° 92](fr/chez-soi-artiste.md).
+**Reprises (10) :** [n° 66](fr/peage-source.md) · [n° 70](fr/tourisme-ia-porte.md) · [n° 73](fr/regard-hier.md) · [n° 74](fr/barriere-flux.md) · [n° 75](fr/fourre-tout-source.md) · [n° 80](fr/vigie-cheque.md) · [n° 92](fr/chez-soi-artiste.md) · [n° 93](fr/retour-guichet.md) · [n° 94](fr/guichet-royaume-uni.md) · [n° 95](fr/guichet-danemark.md).
 
 ### <a id="mort-metadonnee"></a>Mort de la métadonnée
 
@@ -199,7 +199,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Papiers (1) :** [Visible Everywhere, Resolvable Nowhere](https://doi.org/10.5281/zenodo.24708582), 2026-11-20.
 
-**Reprises (5) :** [n° 81](fr/visible-resolvable.md) · [n° 82](fr/charge-gisement.md) · [n° 84](fr/institution-transparente.md) · [n° 91](fr/sceau-et-oubli.md) · [n° 92](fr/chez-soi-artiste.md).
+**Reprises (7) :** [n° 81](fr/visible-resolvable.md) · [n° 82](fr/charge-gisement.md) · [n° 84](fr/institution-transparente.md) · [n° 91](fr/sceau-et-oubli.md) · [n° 92](fr/chez-soi-artiste.md) · [n° 93](fr/retour-guichet.md) · [n° 94](fr/guichet-royaume-uni.md).
 
 ### <a id="resolvable"></a>Résolvable, résoluble
 
@@ -211,7 +211,7 @@ L’[index](INDEX.md) dit quand un texte est paru. Cette page dit quand une noti
 
 **Papiers (1) :** [Visible Everywhere, Resolvable Nowhere](https://doi.org/10.5281/zenodo.24708582), 2026-11-20.
 
-**Reprises (4) :** [n° 80](fr/vigie-cheque.md) · [n° 81](fr/visible-resolvable.md) · [n° 84](fr/institution-transparente.md) · [n° 92](fr/chez-soi-artiste.md).
+**Reprises (5) :** [n° 80](fr/vigie-cheque.md) · [n° 81](fr/visible-resolvable.md) · [n° 84](fr/institution-transparente.md) · [n° 92](fr/chez-soi-artiste.md) · [n° 93](fr/retour-guichet.md).
 
 ### <a id="enqueteur"></a>L’enquêteur (contre le projecteur)
 

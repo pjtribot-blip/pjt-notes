@@ -1,9 +1,14 @@
 # Notes — index
 
-90 notes · Pierre-Jean Tribot · CC BY 4.0
+95 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 95 | Le retour du guichet (II) — Danemark | 19 décembre 2026 | [fr](fr/guichet-danemark.md) | [en](en/guichet-danemark.md) |
+| 94 | Le retour du guichet (I) — Royaume-Uni | 19 décembre 2026 | [fr](fr/guichet-royaume-uni.md) | [en](en/guichet-royaume-uni.md) |
+| 93 | Le retour du guichet | 19 décembre 2026 | [fr](fr/retour-guichet.md) | [en](en/retour-guichet.md) |
+| 92 | Le chez-soi de l’artiste | 10 décembre 2026 | [fr](fr/chez-soi-artiste.md) | [en](en/chez-soi-artiste.md) |
+| 91 | Le sceau et l’oubli | 9 décembre 2026 | [fr](fr/sceau-et-oubli.md) | [en](en/sceau-et-oubli.md) |
 | 90 | Des décisions qui tiennent, un récit qui se retourne | 8 décembre 2026 | [fr](fr/barometre-releve-decembre-2026.md) | [en](en/barometre-releve-decembre-2026.md) |
 | 89 | Le joyau et le royaume | 6 décembre 2026 | [fr](fr/joyau-royaume.md) | [en](en/joyau-royaume.md) |
 | 88 | Le Bon, la Brute et l'appel d'offres | 3 décembre 2026 | [fr](fr/bon-brute-appel-offres.md) | [en](en/bon-brute-appel-offres.md) |
