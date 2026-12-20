@@ -1,9 +1,10 @@
 # Notes — index
 
-98 notes · Pierre-Jean Tribot · CC BY 4.0
+99 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 99 | Le turbo manqué | 20 décembre 2026 | [fr](fr/turbo-manque.md) | [en](en/turbo-manque.md) |
 | 98 | Le mauvais cadeau de Noël | 20 décembre 2026 | [fr](fr/mauvais-cadeau-noel.md) | [en](en/mauvais-cadeau-noel.md) |
 | 97 | Le retour du guichet (IV) — États-Unis | 20 décembre 2026 | [fr](fr/guichet-etats-unis.md) | [en](en/guichet-etats-unis.md) |
 | 96 | Le retour du guichet (III) — France | 20 décembre 2026 | [fr](fr/guichet-france.md) | [en](en/guichet-france.md) |
