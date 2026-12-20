@@ -1,9 +1,11 @@
 # Notes — index
 
-95 notes · Pierre-Jean Tribot · CC BY 4.0
+97 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 97 | Le retour du guichet (IV) — États-Unis | 20 décembre 2026 | [fr](fr/guichet-etats-unis.md) | [en](en/guichet-etats-unis.md) |
+| 96 | Le retour du guichet (III) — France | 20 décembre 2026 | [fr](fr/guichet-france.md) | [en](en/guichet-france.md) |
 | 95 | Le retour du guichet (II) — Danemark | 19 décembre 2026 | [fr](fr/guichet-danemark.md) | [en](en/guichet-danemark.md) |
 | 94 | Le retour du guichet (I) — Royaume-Uni | 19 décembre 2026 | [fr](fr/guichet-royaume-uni.md) | [en](en/guichet-royaume-uni.md) |
 | 93 | Le retour du guichet | 19 décembre 2026 | [fr](fr/retour-guichet.md) | [en](en/retour-guichet.md) |
