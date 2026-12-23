@@ -1,9 +1,10 @@
 # Notes — index
 
-101 notes · Pierre-Jean Tribot · CC BY 4.0
+102 notes · Pierre-Jean Tribot · CC BY 4.0
 
 | # | Titre | Date | FR | EN |
 |--:|---|---|:-:|:-:|
+| 102 | L'État tout nu | 23 décembre 2026 | [fr](fr/etat-tout-nu.md) | [en](en/etat-tout-nu.md) |
 | 101 | Trente-quatre ans et douze mois | 23 décembre 2026 | [fr](fr/trente-quatre-ans-douze-mois.md) | [en](en/trente-quatre-ans-douze-mois.md) |
 | 100 | Le spectateur et l'opérateur | 20 décembre 2026 | [fr](fr/spectateur-operateur.md) | [en](en/spectateur-operateur.md) |
 | 99 | Le turbo manqué | 20 décembre 2026 | [fr](fr/turbo-manque.md) | [en](en/turbo-manque.md) |
