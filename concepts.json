@@ -4,7 +4,7 @@
   "source": "https://github.com/pjtribot-blip/pjt-notes",
   "methode": "Première note du corpus, dans l’ordre de publication, où le terme est attesté. La date est celle de publication portée par la note.",
   "doi": "10.5281/zenodo.24722947",
-  "notes_lues": 95,
+  "notes_lues": 102,
   "concepts": [
     {
       "id": "decouvrabilite",
@@ -256,9 +256,16 @@
         "forme": "augmented government",
         "fichier": "en/gouvernement-augmente.md"
       },
-      "reprises": [],
-      "notes": 1,
-      "occurrences": 3,
+      "reprises": [
+        {
+          "numero": 102,
+          "titre": "L'État tout nu",
+          "date": "23 décembre 2026",
+          "slug": "etat-tout-nu"
+        }
+      ],
+      "notes": 2,
+      "occurrences": 4,
       "papiers": []
     },
     {
@@ -630,10 +637,16 @@
           "titre": "Le retour du guichet (II) — Danemark",
           "date": "19 décembre 2026",
           "slug": "guichet-danemark"
+        },
+        {
+          "numero": 96,
+          "titre": "Le retour du guichet (III) — France",
+          "date": "20 décembre 2026",
+          "slug": "guichet-france"
         }
       ],
-      "notes": 11,
-      "occurrences": 26,
+      "notes": 12,
+      "occurrences": 27,
       "papiers": []
     },
     {
@@ -832,10 +845,16 @@
           "titre": "Le retour du guichet (I) — Royaume-Uni",
           "date": "19 décembre 2026",
           "slug": "guichet-royaume-uni"
+        },
+        {
+          "numero": 97,
+          "titre": "Le retour du guichet (IV) — États-Unis",
+          "date": "20 décembre 2026",
+          "slug": "guichet-etats-unis"
         }
       ],
-      "notes": 8,
-      "occurrences": 13,
+      "notes": 9,
+      "occurrences": 14,
       "papiers": [
         {
           "doi": "10.5281/zenodo.24708582",
@@ -1038,9 +1057,16 @@
         "forme": "transparent institution",
         "fichier": "en/institution-transparente.md"
       },
-      "reprises": [],
-      "notes": 1,
-      "occurrences": 2,
+      "reprises": [
+        {
+          "numero": 102,
+          "titre": "L'État tout nu",
+          "date": "23 décembre 2026",
+          "slug": "etat-tout-nu"
+        }
+      ],
+      "notes": 2,
+      "occurrences": 3,
       "papiers": []
     }
   ],
