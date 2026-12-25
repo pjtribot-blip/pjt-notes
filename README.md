@@ -6,7 +6,7 @@ Le corpus complet de mes notes éditoriales sur l'intelligence artificielle, la 
 
 The complete corpus of my editorial notes on artificial intelligence, culture, publishing and education — in Markdown, bilingual (FR / EN), open.
 
-**81 notes · CC BY 4.0 · [pierrejeantribot.com/notes](https://pierrejeantribot.com/notes/)**
+**102 notes · CC BY 4.0 · [pierrejeantribot.com/notes](https://pierrejeantribot.com/notes/)**
 
 ---
 
@@ -21,6 +21,7 @@ The complete corpus of my editorial notes on artificial intelligence, culture, p
 - `fr/<slug>.md` — la note en français / the note in French
 - `en/<slug>.md` — the same note in English
 - `INDEX.md` — la liste complète, du plus récent au plus ancien / the full list, newest first
+- `livre/` — les cent premières notes réunies en un volume, en français (PDF et EPUB) / the first hundred notes gathered into one volume, in French (PDF and EPUB)
 - `CONCEPTS.md` — la frise des concepts : première note où chaque notion est attestée / timeline of concepts: the first note in which each term is attested
 
 Chaque fichier porte un *frontmatter* YAML : `title, subtitle, slug, date, number, lang, author, source, license`. / Each file carries a YAML frontmatter.
